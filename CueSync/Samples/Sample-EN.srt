@@ -1,0 +1,11 @@
+1
+00:00:00,000 --> 00:00:04,000
+Welcome to CueSync.
+
+2
+00:00:04,000 --> 00:00:08,000
+Two languages, one screen.
+
+3
+00:00:08,000 --> 00:00:12,000
+Pause or seek back to the start.

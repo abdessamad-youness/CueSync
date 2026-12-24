@@ -1,0 +1,21 @@
+{
+  "manifest_version": 3,
+  "name": "CueSync • Local subtitles",
+  "version": "1.8.0",
+  "description": "Add subtitles to a video, customize both tracks, follow the transcript and export SRT files locally.",
+  "permissions": [
+    "activeTab",
+    "scripting"
+  ],
+  "icons": {
+    "128": "icon.png"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "CueSync subtitles"
+  },
+  "minimum_chrome_version": "114",
+  "background": {
+    "service_worker": "memory.js"
+  }
+}
