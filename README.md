@@ -1,3 +1,5 @@
+![CueSync](assets/banner.svg)
+
 # CueSync
 
 Watch a video with your own subtitle file, or put two languages on screen at once. CueSync follows the video clock and lets you change how the subtitles look while you watch.
